@@ -8,7 +8,7 @@ where customer_id in(
     having count(*)>1)
     
     
-```
+
 DELETE FROM raw_customers
 WHERE ROWID IN (
     SELECT rid
